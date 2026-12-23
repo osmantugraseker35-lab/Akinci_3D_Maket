@@ -32,6 +32,7 @@ Baskıda çıkanlar (STL):
 - Flap, kanatçık, irtifa ve istikamet dümeni çizgileri (kanatta altta da), gövde panel çizgileri
 - Arka gövde yanlarındaki servis kapakları, kanat ve yatay kuyruk altındaki ince kapak izleri
 - Kaporta yanlarındaki üçgen hava girişi ve panel halkaları
+- Kanadın hemen arkasında gövdenin iki yanındaki kemerli yuvarlak ağız (0,9 mm oyuk)
 - Dış kanadın yukarı kıvrılıp sivrilen uçları, motor kaportaları, yan egzozlar, çene hava ağzı
 - Kanat altında her yanda 4 boş askı (toplam 8)
 - Burun ve ana iniş takımı
@@ -40,14 +41,14 @@ Baskıda çıkanlar (STL):
 Yalnız renkli dosyalarda (OBJ/GLB):
 
 - Al bayrak, J-61, kokartlar, pervane uyarı çizgisi
-- Kanat, yatay ve dikey kuyruk hücum kenarlarındaki siyah şeritler
+- Kanat, yatay ve dikey kuyruk hücum kenarlarındaki siyah şeritler, gövde ağzının koyu içi
 - Siyah palalar ve beyaz uç bantları, bronz egzozlar
 
 Firma ve ürün logoları yapılmadı.
 
 ## Ölçü
 
-Açıklık 199,2 mm, boy 122 mm, tekerlekten kuyruk ucuna 41 mm. Gerçek ölçüler 20 m, 12,2 m ve 4,1 m (https://baykartech.com/en/uav/bayraktar-akinci/). Stand tabanı 96 x 60 mm, standla toplam yükseklik yaklaşık 56 mm.
+Açıklık 199,2 mm, boy 122 mm, tekerlekten kuyruk ucuna 41 mm. Gerçek ölçüler 20 m, 12,2 m ve 4,1 m (https://baykartech.com/en/uav/bayraktar-akinci/). Stand tabanı 96 x 60 mm; maket üç tekerleğiyle tabandaki 0,6 mm yuvalara oturur. Standla toplam yükseklik yaklaşık 49 mm.
 
 ## Parçalar
 
@@ -62,7 +63,7 @@ Açıklık 199,2 mm, boy 122 mm, tekerlekten kuyruk ucuna 41 mm. Gerçek ölçü
 | 7_kanat_uclari | sol ve sağ kıvrık kanat ucu | kanatla birleşen kesim yüzü (dik dururlar) |
 | 8_kucuk_parcalar | iki pervane, iki gövde kaması, iki pervane mili | düz yüz |
 | 9_inis_takimi | ana takım (köprü halinde) ve burun takımı | tekerlek altı / yan yüz |
-| 10_stand | taban ve ayak, tek parça | alt yüz |
+| 10_stand | tekerlek yuvalı taban | alt yüz |
 
 10 dosya, 17 cisim. Parçalar STL içinde baskı yönünde durur, döndürmeyin. En uzun parça 122 mm; A1 mini ve Ender-3 V3 SE tablasına sığar.
 
@@ -74,6 +75,14 @@ Açıklık 199,2 mm, boy 122 mm, tekerlekten kuyruk ucuna 41 mm. Gerçek ölçü
 - Gövde yarılarında kuyruk yüzeyleri dik ve ince basılır; dış duvarı yavaş basın, parça soğumaya vakit bulsun.
 - Kanat altındaki 0,65 mm derinlikteki yuvanın tavanı köprü olarak basılır.
 
+## Denge
+
+Uzun kuyruk ve geride kalan kanat yüzünden ağırlık merkezi ana tekerleklerin arkasında kalır. Bu yüzden iniş takımı pimlerini gövdeye, üç tekerleği de tabandaki yuvalarına yapıştırın. Yapıştırılınca maket ağırlık koymadan durur; hesaba göre yükü bacaklar taşır.
+
+Ağırlık haznesi isteğe bağlıdır. Gövde yarılarının burnunda kapalı bir boşluk vardır (iki yarıda toplam yaklaşık 0,97 cm3). Küçük çelik bilyeyle yaklaşık 4,5 g alır; somun ya da vida daha az sığar. Tekerlekleri yapıştırmadan durdurmak için en az 6 g gerekir ve 6 g çelik bu hazneye sığmaz. Onun için tekerlekleri her durumda yapıştırın; hazneye koyduğunuz ağırlık yalnız bacaklardaki yükü azaltır.
+
+Dolu PLA varsayımıyla (yaklaşık 20 g maket) ağırlık merkezi ana tekerleklerin 4,5 g ile 1,3 mm, 6 g ile 2,5 mm önünde kalır. %15 dolguyla basılırsa 4,5 g için pay yaklaşık 1,7 mm olur. Pay her durumda dardır. Bunlar hesaptır, basılıp denenmedi.
+
 ## Geçmeler
 
 Pim ve yuvalarda boşluk her yanda 0,13 mm, ağızlar pahlı. Sıkı gelirse pimi hafifçe zımparalayın.
@@ -82,18 +91,19 @@ Pim ve yuvalarda boşluk her yanda 0,13 mm, ağızlar pahlı. Sıkı gelirse pim
 - Kanat dilleri: solda tek geniş dil (9 mm), sağda iki dar dil (3,2 mm). Kanatlar yer değiştirmez.
 - Kanat uçları: kanattaki 45 derecelik kesimin altından 3 mm'lik bir dil uzanır, uç üstten bu dile oturur ve yapıştırılır. Boşluk 0,13 mm. İki uç birbirinin aynasıdır, karıştırmayın.
 - Kaporta altı: kanat altındaki yuva parçanın dış hattıyla aynıdır, sol ve sağ birbirine oturmaz. Yapıştırılır.
-- Takımlar ve stand: köşesi pahlı dikdörtgen.
+- Takımlar: köşesi pahlı dikdörtgen.
+- Stand: tekerlek yuvaları her yanda 0,13 mm boşluklu.
 
 ## Montaj
 
 1. Sol gövde yarısına iki kamayı takın.
-2. Sağ yarıyı kapatıp yapıştırın.
+2. İsterseniz burundaki hazneye ağırlık koyup yapıştırın (Denge bölümü), sonra sağ yarıyı kapatıp yapıştırın.
 3. Kanat dillerini gövde yanlarındaki yuvalara itin.
 4. Kanat uçlarını dillerin üstüne oturtup yapıştırın. Dil oluğu alta gelir, uç yukarı kıvrılır. Alt yüzdeki harf L ise sol, R ise sağ kanattır. 7_kanat_uclari.stl içinde Y değeri küçük olan (dilimleyicide öndeki) cisim sağ uçtur.
 5. Kaporta altlarını kanatların altındaki yuvalara yapıştırın.
 6. Pervane millerini kaportalara, pervaneleri millere takın.
-7. İniş takımlarını alttan yuvalarına itin. Kaporta altlarından sonra takılır, yoksa kaporta tekerleğe takılır.
-8. Uçağı stand ayağına oturtun.
+7. İniş takımlarını alttan yuvalarına itip pimlerini yapıştırın. Kaporta altlarından sonra takılır, yoksa kaporta tekerleğe takılır.
+8. Üç tekerleği tabandaki yuvalarına oturtup yapıştırın.
 
 ![parçalar](render_parcalar.png)
 ![geçmeler](render_montaj.png)
@@ -105,7 +115,7 @@ Pim ve yuvalarda boşluk her yanda 0,13 mm, ağızlar pahlı. Sıkı gelirse pim
 - Kanat planı ve gövde genişliği için düzgün bir üstten fotoğraf bulamadım. Plan, havadan çekilmiş eğik fotoğraflardan ve üçüncü taraf bir çizim görüntüsünden oranlandı.
 - Askıların açıklık boyunca yerleri ve biçimi yaklaşıktır.
 - Pervane çapı (21 mm, gerçekte yaklaşık 2,1 m) yan fotoğraftan ölçüldü.
-- İniş takımı gerçekte katlanır; maket standda takımlar açık durur.
+- İniş takımı gerçekte katlanır; maket takımları açık, tekerlekleri üstünde durur.
 - Kokartın yalnız sol kanat üstünde ve gövde yanlarında olanları yapıldı. Kanat altındakiler okunmadığı için yok.
 - Kanat altındaki küçük flap taşıyıcı kaportaları, ince statik boşaltıcılar ve yazılı uyarılar yok.
 - Kanadın gerçekteki burulması bu ölçekte modellenmedi; bükümlü görünüş plan biçimi, 2 derece dihedral ve kıvrık uçlarla verildi. Uç yükselişi yaklaşık 0,65 m alındı; eğik fotoğraflardan göz kararı oranlandı. Kapak ve kapak izlerinin yerleri de yaklaşıktır.
