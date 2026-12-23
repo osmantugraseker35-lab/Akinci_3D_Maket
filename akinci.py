@@ -188,14 +188,14 @@ KANAT = KANAT - hull_pts([(x, y, z) for x in (-90.0, -60.0) for y in (x + 171.5,
 
 
 KES = 123.0                       # kesim duzlemi (yerel): y - x = KES
-BIN, BIN_H = 3.0, .6              # bindirme boyu ve kalinligi
+BIN, BIN_H = 3.0, .82             # bindirme boyu ve kalinligi
 
 
 def bindirme(pay=0.0):
     """kesim yuzunden uca uzanan alt dil; ucu 45 derece, desteksiz"""
     out = []
     for y in np.linspace(5.9, 7.8, 19):
-        for s in (le(y) + .15, le(y) + .68):
+        for s in (le(y) + .15, le(y) + .62):
             out.append((X(s), y*S))
     iz = cs(out[0::2] + out[1::2][::-1])
     if pay:

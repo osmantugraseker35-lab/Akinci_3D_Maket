@@ -101,7 +101,7 @@ Pim ve yuvalarda boşluk her yanda 0,13 mm, ağızlar pahlı. Sıkı gelirse pim
 3. Kanat dillerini gövde yanlarındaki yuvalara itin.
 4. Kanat uçlarını dillerin üstüne oturtup yapıştırın. Dil oluğu alta gelir, uç yukarı kıvrılır. Alt yüzdeki harf L ise sol, R ise sağ kanattır. 7_kanat_uclari.stl içinde Y değeri küçük olan (dilimleyicide öndeki) cisim sağ uçtur.
 5. Kaporta altlarını kanatların altındaki yuvalara yapıştırın.
-6. Pervane millerini kaportalara, pervaneleri millere takın.
+6. Pervane millerini kaportalara, pervaneleri millere birer damla yapıştırıcıyla takın.
 7. İniş takımlarını alttan yuvalarına itip pimlerini yapıştırın. Kaporta altlarından sonra takılır, yoksa kaporta tekerleğe takılır.
 8. Üç tekerleği tabandaki yuvalarına oturtup yapıştırın.
 
