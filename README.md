@@ -1,5 +1,7 @@
 # Bayraktar AKINCI 3D baskı maketi
 
+> **Baskı öncesi** · [Güncel parça ayarları ve 3MF dosyaları](BASKI.md). Aşağıdaki yön, destek veya kenarlık önerileri farklıysa güncel tabloyu kullanın.
+
 Bayraktar AKINCI insansız hava aracının 1:100 ölçekli durağan sergi maketi. Resmî ürün değildir, Baykar ile bir ilgisi yoktur, hobi amaçlı çizilmiştir. Yalnız dış görünüşü gösterir. Henüz basılıp denenmedi.
 
 Boyama Jandarma'nın J-61 kuyruk numaralı uçağının havada çekilmiş fotoğrafına göredir.
