@@ -1,3 +1,152 @@
+[English](#english) · [Türkçe](#turkce)
+
+![genel](render_34_on.png)
+![stand](render_stand.png)
+![yan](render_yan.png)
+![kuyruk](render_yakin_2.png)
+
+![parçalar](render_parcalar.png)
+![geçmeler](render_montaj.png)
+
+<a id="english"></a>
+
+# Bayraktar AKINCI 3D-printable model
+
+> **Before printing** · [Current per-part settings and 3MF files](BASKI.md). If the orientation, support or brim advice below differs, use the current table.
+
+A 1:100 static display model of the Bayraktar AKINCI unmanned aircraft. Not an official product, not connected with Baykar, drawn as a hobby. It shows the exterior only. It has not been printed or tried yet.
+
+The paint scheme follows an air-to-air photo of the Gendarmerie aircraft with tail number J-61.
+
+## Source for it being in service
+
+The first AKINCIs entered the inventory at the ceremony in Çorlu on 29 August 2021.
+
+- https://armyrecognition.com/news/aerospace-news/2021/bayraktar-akinci-ucav-officially-enters-turkish-inventory
+
+## Variant and propeller
+
+The propeller has 5 blades. They can be counted in photos, and Wikipedia says the same.
+
+The model was drawn with the B/C type engine cowling: one exhaust pipe on each side of the cowling, just behind the propeller (photos of J-61 and of PT-10 at Le Bourget 2025). These pipes are not visible on the A type aircraft numbered S1 at Teknofest 2021. The pipes match the PT6-engined B and C; I found no external difference that would tell B from C. This is an inference; I saw no source stating which variant J-61 is.
+
+## Details
+
+In the print (STL):
+
+- Fuselage silhouette, antenna dome on top, long hatch under the nose, nose and belly antennas
+- Electro-optical ball in the middle of the belly, drop-shaped antenna under the tail
+- Single vertical tail (a boom reaching forward at the top, one small pod at the top of the leading edge and three on each side, two wires at the trailing edge), downward-angled horizontal tail
+- Fairing where the wing root meets the fuselage
+- Flap, aileron, elevator and rudder lines (also under the wing), fuselage panel lines
+- Service hatches on the rear fuselage sides, fine hatch marks under the wing and horizontal tail
+- Triangular air intake and panel rings on the cowling sides
+- Arched round opening on each side of the fuselage just behind the wing (0.9 mm recess)
+- Upswept pointed tips of the outer wing, engine cowlings, side exhausts, chin air intake
+- 4 empty pylons under each wing (8 in total)
+- Nose and main landing gear
+- J-61 recessed 0.3 mm on both sides of the vertical tail (letter height 2.2 mm, strokes at least 0.4 mm)
+
+In the colour files only (OBJ/GLB):
+
+- Red flag, J-61, roundels, propeller warning line
+- Black strips on the leading edges of wing, horizontal and vertical tail, dark inside of the fuselage opening
+- Black blades with white tip bands, bronze exhausts
+
+Company and product logos were not modelled.
+
+## Size
+
+Span 199.2 mm, length 122 mm, 41 mm from wheels to tail tip. Real dimensions are 20 m, 12.2 m and 4.1 m (https://baykartech.com/en/uav/bayraktar-akinci/). The stand base is 96 x 60 mm; the model sits on its three wheels in 0.6 mm sockets in the base. Total height with the stand is about 49 mm.
+
+## Parts
+
+| File (renksiz_STL) | Part | Face on the bed |
+|---|---|---|
+| 1_govde_sol | left fuselage half (with half tails) | cut face |
+| 2_govde_sag | right fuselage half (with half tails) | cut face |
+| 3_kanat_sol | left wing | underside |
+| 4_kanat_sag | right wing | underside |
+| 5_motor_aski_sol | left lower cowling and pylons, one piece | top face |
+| 6_motor_aski_sag | right lower cowling and pylons, one piece | top face |
+| 7_kanat_uclari | left and right upswept wing tips | cut face that joins the wing (they stand upright) |
+| 8_kucuk_parcalar | two propellers, two fuselage keys, two propeller shafts | flat face |
+| 9_inis_takimi | main gear (as a bridge) and nose gear | under the wheels / side face |
+| 10_stand | base with wheel sockets | underside |
+
+10 files, 17 bodies. Parts are already in print orientation inside the STL files; do not rotate them. The longest part is 122 mm; it fits the A1 mini and Ender-3 V3 SE beds.
+
+## Printing
+
+- FDM, 0.4 mm nozzle, 0.12 mm layers, 15% infill, no supports.
+- Keep thin wall detection (or Arachne) on. Lines are 0.4 mm.
+- Use a brim for 7_kanat_uclari, 8_kucuk_parcalar and 9_inis_takimi. The wing tips are thin parts 34 mm tall; print them slowly. The main gear prints upright on the flat soles of the two wheels.
+- On the fuselage halves the tail surfaces print upright and thin; print the outer wall slowly and give the part time to cool.
+- The ceiling of the 0.65 mm deep slot under the wing prints as a bridge.
+
+## Balance
+
+Because of the long tail and the rear-set wing, the centre of gravity falls behind the main wheels. So glue the landing gear pins into the fuselage and all three wheels into their sockets in the base. Once glued, the model stands without any ballast; by calculation the legs carry the load.
+
+The ballast chamber is optional. The noses of the fuselage halves contain a closed cavity (about 0.97 cm3 in total across both halves). With small steel balls it takes about 4.5 g; nuts or screws fit less. Stopping it from tipping without gluing the wheels needs at least 6 g, and 6 g of steel does not fit in this chamber. So glue the wheels in any case; any weight you put in the chamber only reduces the load on the legs.
+
+Assuming solid PLA (a model of about 20 g), the centre of gravity stays 1.3 mm ahead of the main wheels with 4.5 g and 2.5 mm with 6 g. Printed at 15% infill, the margin with 4.5 g is about 1.7 mm. The margin is narrow in every case. These are calculations; nothing was printed or tried.
+
+## Joints
+
+Pins and slots have 0.13 mm clearance on each side, with chamfered mouths. If tight, sand the pin lightly.
+
+- Fuselage keys: D section at the front, square with a chamfered corner at the back.
+- Wing tongues: one wide tongue (9 mm) on the left, two narrow tongues (3.2 mm) on the right. The wings cannot be swapped.
+- Wing tips: a 3 mm tongue extends from under the 45-degree cut on the wing; the tip seats onto it from above and is glued. Clearance is 0.13 mm. The two tips are mirror images; do not mix them up.
+- Lower cowling: the slot under the wing matches the outline of the part, so left and right do not fit each other. Glued.
+- Gear: rectangle with a chamfered corner.
+- Stand: wheel sockets with 0.13 mm clearance on each side.
+
+## Assembly
+
+1. Fit the two keys into the left fuselage half.
+2. If you like, put ballast in the nose chamber and glue it (see Balance), then close the right half and glue it.
+3. Push the wing tongues into the slots on the fuselage sides.
+4. Seat the wing tips on the tongues and glue them. The tongue groove goes underneath and the tip curves up. An L on the underside means left wing, R means right. In 7_kanat_uclari.stl the body with the smaller Y value (the front one in the slicer) is the right tip.
+5. Glue the lower cowlings into the slots under the wings.
+6. Fit the propeller shafts into the cowlings and the propellers onto the shafts with a drop of glue each.
+7. Push the landing gear into its slots from below and glue the pins. Fit it after the lower cowlings, otherwise the cowling catches on the wheel.
+8. Seat all three wheels in the sockets in the base and glue them.
+
+## Uncertainties
+
+- The aircraft variant (above). That J-61 is a Gendarmerie aircraft is inferred from the tail letter.
+- The electro-optical ball is not under the nose but in the middle of the belly, behind the wing. In the photos I looked at there is no ball under the nose, only a long hatch and small tubes.
+- I found no proper top-down photo for the wing planform and fuselage width. The planform was scaled from angled air-to-air photos and a third-party drawing image.
+- Pylon positions and shapes along the span are approximate.
+- The propeller diameter (21 mm, about 2.1 m in reality) was measured from a side photo.
+- The real landing gear retracts; the model stands with gear down, on its wheels.
+- Only the roundels on top of the left wing and on the fuselage sides were made. The ones under the wing are missing because they could not be made out.
+- No small flap track fairings under the wing, thin static dischargers or written warnings.
+- The real wing twist was not modelled at this scale; the curved look comes from the planform, 2 degrees of dihedral and upswept tips. The tip rise was taken as about 0.65 m, judged by eye from angled photos. Hatch and hatch mark positions are also approximate.
+
+## Regenerating
+
+    python akinci.py .
+    blender --background --factory-startup --python akinci_blender.py -- .
+
+Python needs `manifold3d` and `numpy`. The lettering uses Arial Bold from Windows.
+
+## Photo sources
+
+- https://commons.wikimedia.org: "Bayraktar Akıncı in Azerbaijani Air Force 1-5", "Bayraktar Akıncı TurkishArmy Teknofest2021 (1-3)", "Arrière d'un drone akinci au Bourget 2025" and the same series, "Baykar Akinci.jpg"
+- Flight and runway photos on https://baykartech.com/en/uav/bayraktar-akinci/ (J-61, PT-7)
+- https://en.wikipedia.org/wiki/Bayraktar_Ak%C4%B1nc%C4%B1
+
+## License
+
+Code is MIT (LICENSE), models and images are CC BY 4.0 (LICENSE-MODELS).
+
+---
+
+<a id="turkce"></a>
+
 # Bayraktar AKINCI 3D baskı maketi
 
 > **Baskı öncesi** · [Güncel parça ayarları ve 3MF dosyaları](BASKI.md). Aşağıdaki yön, destek veya kenarlık önerileri farklıysa güncel tabloyu kullanın.
@@ -5,11 +154,6 @@
 Bayraktar AKINCI insansız hava aracının 1:100 ölçekli durağan sergi maketi. Resmî ürün değildir, Baykar ile bir ilgisi yoktur, hobi amaçlı çizilmiştir. Yalnız dış görünüşü gösterir. Henüz basılıp denenmedi.
 
 Boyama Jandarma'nın J-61 kuyruk numaralı uçağının havada çekilmiş fotoğrafına göredir.
-
-![genel](render_34_on.png)
-![stand](render_stand.png)
-![yan](render_yan.png)
-![kuyruk](render_yakin_2.png)
 
 ## Hizmette olduğunun kaynağı
 
@@ -106,9 +250,6 @@ Pim ve yuvalarda boşluk her yanda 0,13 mm, ağızlar pahlı. Sıkı gelirse pim
 6. Pervane millerini kaportalara, pervaneleri millere birer damla yapıştırıcıyla takın.
 7. İniş takımlarını alttan yuvalarına itip pimlerini yapıştırın. Kaporta altlarından sonra takılır, yoksa kaporta tekerleğe takılır.
 8. Üç tekerleği tabandaki yuvalarına oturtup yapıştırın.
-
-![parçalar](render_parcalar.png)
-![geçmeler](render_montaj.png)
 
 ## Emin olunmayanlar
 
