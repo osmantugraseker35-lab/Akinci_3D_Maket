@@ -78,7 +78,7 @@ Span 199.2 mm, length 122 mm, 41 mm from wheels to tail tip. Real dimensions are
 
 ## Printing
 
-- FDM, 0.4 mm nozzle, 0.12 mm layers, 15% infill, no supports.
+- FDM, 0.4 mm nozzle, 0.12 mm layers, 15% infill, supports on only for `1_govde_sol`, `2_govde_sag`, `3_kanat_sol`, `4_kanat_sag`, `8_kucuk_parcalar`, off for all other parts ([BASKI.md](BASKI.md)).
 - Keep thin wall detection (or Arachne) on. Lines are 0.4 mm.
 - Use a brim for 7_kanat_uclari, 8_kucuk_parcalar and 9_inis_takimi. The wing tips are thin parts 34 mm tall; print them slowly. The main gear prints upright on the flat soles of the two wheels.
 - On the fuselage halves the tail surfaces print upright and thin; print the outer wall slowly and give the part time to cool.
@@ -215,7 +215,7 @@ Açıklık 199,2 mm, boy 122 mm, tekerlekten kuyruk ucuna 41 mm. Gerçek ölçü
 
 ## Baskı
 
-- FDM, 0,4 mm nozül, 0,12 mm katman, %15 dolgu, destek yok.
+- FDM, 0,4 mm nozül, 0,12 mm katman, %15 dolgu, destek yalnız `1_govde_sol`, `2_govde_sag`, `3_kanat_sol`, `4_kanat_sag`, `8_kucuk_parcalar` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)).
 - İnce duvar algılama (ya da Arachne) açık olsun. Çizgiler 0,4 mm.
 - 7_kanat_uclari, 8_kucuk_parcalar ve 9_inis_takimi için kenar eteği (brim) kullanın. Kanat uçları 34 mm yüksekliğinde ince parçalar, yavaş basın. Ana takım iki tekerleğin düz tabanında dik basılır.
 - Gövde yarılarında kuyruk yüzeyleri dik ve ince basılır; dış duvarı yavaş basın, parça soğumaya vakit bulsun.
