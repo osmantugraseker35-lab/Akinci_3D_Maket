@@ -114,7 +114,7 @@ def simetrik(sle, ste, y, zc, t):
     """simetrik kesit: ust ve alt yuz"""
     u = np.array([0, .03, .1, .22, .4, .6, .8, .93, 1.0])
     f = np.array([.25, .55, .83, .99, .96, .76, .50, .34, .28])
-    ust = [(X(sle + (ste - sle)*a), y, zc + b*t/2) for a, b in zip(u, f)]
+    ust = [(X(sle + (ste - sle)*a), y, zc + max(b*t/2, .23)) for a, b in zip(u, f)]   # firar kenari en az 0.46
     return ust + [(p[0], p[1], 2*zc - p[2]) for p in ust]
 
 
@@ -130,13 +130,16 @@ def stab(k):
 
 
 STAB = stab(1) + stab(-1)
+# oluklar altinda 0.6 et kalsin
+oz = union([hull_pts([(X(q[s_]), k*q[0], q[3] + dz) for q in (a, b) for s_ in (1, 2) for dz in (-.3, .3)])
+            for k in (1, -1) for a, b in zip(STAB_K, STAB_K[1:])]) ^ STAB
 # irtifa dumeni ayrim cizgisi (ust ve alt yuz)
 oluk = union([ust_cizgi([(10.88, k*.35), (11.82, k*2.42)]) + ust_cizgi([(10.88, k*.35), (11.45, k*.35)])
               + ust_cizgi([(11.82, k*2.42), (12.25, k*2.42)]) for k in (1, -1)])
 kabuk = STAB - (STAB.translate([0, 0, .25]) ^ STAB.translate([0, 0, -.25]))
 STAB = STAB - (kabuk ^ oluk)
 alt_iz = union([ust_cizgi([(s0, k*y), (s0 + .16, k*y)], .6) for k in (1, -1) for s0, y in ((10.95, .9), (11.33, 1.8))])
-STAB = STAB - ((STAB - STAB.translate([0, 0, .25])) ^ alt_iz)
+STAB = STAB - ((STAB - STAB.translate([0, 0, .25])) ^ alt_iz) + oz
 
 
 # ------------------------------------------------------------ kanat (yerel: alt yuz z=0)
@@ -511,12 +514,14 @@ KAMA = PER                        # kamalar ve miller pervanelerle ayni dosyada
 # yuva tavani 0.6'nin altina inecekse (hucum kenari burnu) tavan tamamen acilir
 _govde = KANAT + turn(ust_kaporta(1).translate([0, 0, -ZW]), (1, 0, 0), -DIH)
 CENTIK = (yuva_2b() - _govde.translate([0, 0, -(TB + .1 + .65)]).slice(.001)).extrude(8).translate([0, 0, -.02])
+# nasel yuvasinin tavani 10 mm ustu kopru olmasin: ortada ince kaburga, dilde karsiligi
+KABURGA = CrossSection.square([10.0, .8]).translate([-50.0, YN - .4])
 
 kanat_m = {}
 for k, ad in ((1, KSOL), (-1, KSAG)):
     kok_ = (KANAT - uc_yari()) + PITOT + (KANAT ^ bindirme())
     govde_kanat = kanada_tasi(kok_, k) + ust_kaporta(k)
-    govde_kanat = govde_kanat - kanada_tasi(yuva_2b().extrude(TB + .12).translate([0, 0, -.02]) + CENTIK, k)
+    govde_kanat = govde_kanat - kanada_tasi((yuva_2b() - KABURGA).extrude(TB + .12).translate([0, 0, -.02]) + CENTIK, k)
     govde_kanat = govde_kanat - kanada_tasi(box([-99, -99, -20], [99, 120, 0]), k)    # alt yuz duz
     kanat_m[ad] = govde_kanat
 
@@ -539,8 +544,8 @@ P = {
     SAG: govde_tam ^ SAG_Y,
     KSOL: kanat_m[KSOL],
     KSAG: kanat_m[KSAG],
-    MSOL: motor_aski(1),
-    MSAG: motor_aski(-1),
+    MSOL: motor_aski(1) - kanada_tasi(KABURGA.offset(BOSLUK, JoinType.Miter, 3.0).extrude(1.0), 1),
+    MSAG: motor_aski(-1) - kanada_tasi(KABURGA.offset(BOSLUK, JoinType.Miter, 3.0).extrude(1.0), -1),
     PER: pervane_yeri(1) + pervane_yeri(-1),
     TAKIM: ANA + BURUN,
     UC: uc_parca(1) + uc_parca(-1),
